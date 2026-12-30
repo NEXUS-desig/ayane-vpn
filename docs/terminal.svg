@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <style>
+      .cap { font-family: "Inter","Segoe UI",sans-serif; fill: #8f897f; font-size: 12px; }
+      .mono { font-family: "JetBrains Mono","Cascadia Mono",Consolas,"Microsoft YaHei",monospace; font-size: 13px; fill: #d7d2c8; }
+      .dim { fill: #7d786f; }
+      .or { fill: #ff8b63; }
+      .grn { fill: #6fdcaa; }
+      .cyn { fill: #7fd6e6; }
+      .wht { fill: #f3efe6; font-weight: 700; }
+      .bold { font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1200" height="660" rx="16" fill="#0b0b0c"/>
+  <rect x="1" y="1" width="1198" height="658" rx="15" fill="none" stroke="#26262d" stroke-width="1.5"/>
+  <circle cx="34" cy="28" r="6" fill="#3a3a42"/><circle cx="56" cy="28" r="6" fill="#3a3a42"/><circle cx="78" cy="28" r="6" fill="#ff6b45"/>
+  <text x="1180" y="32" text-anchor="end" class="cap">root@vps — bash</text>
+  <line x1="1" y1="52" x2="1199" y2="52" stroke="#1e1e24"/>
+
+  <text x="40" y="88" class="mono or bold">    ╭──────────────────────────────────────────────────────────────╮</text>
+  <text x="40" y="108" class="mono or bold">    │      A Y A N E   V P N   ·   绫 音 节 点                     │</text>
+  <text x="40" y="128" class="mono or bold">    │      VLESS + Reality  ·  Hysteria2  ·  3x-ui Panel           │</text>
+  <text x="40" y="148" class="mono or bold">    ╰──────────────────────────────────────────────────────────────╯</text>
+  <text x="40" y="170" class="mono dim">  v2.0.0 · 443 SNI 复用 · 自签 HTTPS 面板 · 一键部署</text>
+
+  <text x="40" y="212" class="mono wht or">==&gt; [1/7] 检查端口</text>
+  <text x="40" y="234" class="mono">  <tspan class="grn">✓</tspan> 对外：Reality TCP/443 · Hysteria2 UDP/443 · 面板共用 TCP/443</text>
+  <text x="40" y="254" class="mono dim">  <tspan class="cyn">▸</tspan> 内部：Xray 127.0.0.1:10443 · 3x-ui 127.0.0.1:18443</text>
+
+  <text x="40" y="288" class="mono wht or">==&gt; [2/7] 安装程序</text>
+  <text x="40" y="310" class="mono">  <tspan class="grn">✓</tspan> Hysteria2 已安装：v2.6.5</text>
+  <text x="40" y="330" class="mono">  <tspan class="grn">✓</tspan> 3x-ui 已安装</text>
+
+  <text x="40" y="364" class="mono wht or">==&gt; [4/7] 配置 3x-ui 面板</text>
+  <text x="40" y="386" class="mono">  <tspan class="grn">✓</tspan> 3x-ui 面板已启动（HTTPS 127.0.0.1:18443）</text>
+  <text x="40" y="406" class="mono">  <tspan class="grn">✓</tspan> 已在 3x-ui 中创建 VLESS-Reality 入站（127.0.0.1:10443）</text>
+
+  <text x="40" y="440" class="mono wht or">==&gt; [5/7] 配置 Nginx SNI 复用（TCP 443）</text>
+  <text x="40" y="462" class="mono">  <tspan class="grn">✓</tspan> 经 443 端口访问面板正常（HTTP 200）</text>
+
+  <text x="40" y="496" class="mono dim">──────────────────────────────────────────────────────────────</text>
+  <text x="40" y="518" class="mono">服务器：203.0.113.10</text>
+  <text x="40" y="540" class="mono"><tspan class="or">Reality (TCP/443)</tspan>    <tspan class="dim">vless://••••••••@203.0.113.10:443?security=reality&amp;sni=www.microsoft.com…</tspan></text>
+  <text x="40" y="562" class="mono"><tspan class="or">Hysteria2 (UDP/443)</tspan>  <tspan class="dim">hysteria2://••••••••@203.0.113.10:443/?sni=www.microsoft.com&amp;insecure=1…</tspan></text>
+  <text x="40" y="588" class="mono"><tspan class="or">3x-ui 面板</tspan>  <tspan class="cyn">https://203.0.113.10/7f3a9c2e1d/</tspan>  <tspan class="dim">用户名 admin · 密码 ••••••••</tspan></text>
+  <text x="40" y="610" class="mono dim">──────────────────────────────────────────────────────────────</text>
+  <text x="40" y="636" class="mono grn bold">  ✓ 部署完成！请放行安全组 TCP/443 与 UDP/443</text>
+</svg>
